@@ -1,6 +1,6 @@
 body {background-color: rgb(174, 245, 174);}
 button {border-color: black ; background-color: grey; color: white;}
-#question {background-color: aquamarine;
+#question, #bottom {background-color: aquamarine;
 width: 500px;
 margin: 20px auto;
 text-align: center;
